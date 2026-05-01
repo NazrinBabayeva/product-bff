@@ -1,0 +1,13 @@
+package com.example.productbff;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class ProductBffApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
